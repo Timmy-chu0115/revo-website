@@ -812,6 +812,7 @@ ol.home-steps { display: flex; flex-direction: column; gap: 28px; margin-top: 32
 @media (max-width: 899px) {
   body[data-page^="homes-weilai"] .site-footer { padding-bottom: calc(80px + env(safe-area-inset-bottom, 0px)); }
 }
+.homes-d-note { margin-top: 14px; }
 
 /* ==========================================================================
    屋主服務 /plans/

@@ -583,6 +583,136 @@
    1800
   ]
  },
+ "nanping-01-living": {
+  "fallback": 1200,
+  "h": 1200,
+  "w": 1800,
+  "widths": [
+   480,
+   800,
+   1200,
+   1800
+  ]
+ },
+ "nanping-02-sofa": {
+  "fallback": 1200,
+  "h": 1200,
+  "w": 1800,
+  "widths": [
+   480,
+   800,
+   1200,
+   1800
+  ]
+ },
+ "nanping-03-window": {
+  "fallback": 1200,
+  "h": 1200,
+  "w": 1800,
+  "widths": [
+   480,
+   800,
+   1200,
+   1800
+  ]
+ },
+ "nanping-04-tv": {
+  "fallback": 1200,
+  "h": 1200,
+  "w": 1800,
+  "widths": [
+   480,
+   800,
+   1200,
+   1800
+  ]
+ },
+ "nanping-05-dining": {
+  "fallback": 1200,
+  "h": 1200,
+  "w": 1800,
+  "widths": [
+   480,
+   800,
+   1200,
+   1800
+  ]
+ },
+ "nanping-06-dining-living": {
+  "fallback": 1200,
+  "h": 1200,
+  "w": 1800,
+  "widths": [
+   480,
+   800,
+   1200,
+   1800
+  ]
+ },
+ "nanping-07-kitchen": {
+  "fallback": 1200,
+  "h": 1200,
+  "w": 1800,
+  "widths": [
+   480,
+   800,
+   1200,
+   1800
+  ]
+ },
+ "nanping-08-balcony": {
+  "fallback": 1200,
+  "h": 1800,
+  "w": 1200,
+  "widths": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "nanping-09-bedroom": {
+  "fallback": 1200,
+  "h": 1200,
+  "w": 1800,
+  "widths": [
+   480,
+   800,
+   1200,
+   1800
+  ]
+ },
+ "nanping-10-bedroom-window": {
+  "fallback": 1200,
+  "h": 1200,
+  "w": 1800,
+  "widths": [
+   480,
+   800,
+   1200,
+   1800
+  ]
+ },
+ "nanping-11-desk": {
+  "fallback": 1200,
+  "h": 1200,
+  "w": 1800,
+  "widths": [
+   480,
+   800,
+   1200,
+   1800
+  ]
+ },
+ "nanping-12-bath": {
+  "fallback": 1012,
+  "h": 1800,
+  "w": 1012,
+  "widths": [
+   480,
+   800,
+   1012
+  ]
+ },
  "qingxi-wall-desktop": {
   "fallback": 1200,
   "h": 1200,
