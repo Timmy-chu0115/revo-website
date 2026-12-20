@@ -171,3 +171,4 @@
 @media (max-width: 899px) {
   body[data-page^="homes-weilai"] .site-footer { padding-bottom: calc(80px + env(safe-area-inset-bottom, 0px)); }
 }
+.homes-d-note { margin-top: 14px; }

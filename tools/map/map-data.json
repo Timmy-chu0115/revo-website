@@ -69,9 +69,9 @@
   "gushan": [
    {
     "names": [
-     "Project No.14"
+     "南屏和煦"
     ],
-    "status": "soon",
+    "status": "rent",
     "lat": 22.66452,
     "lng": 120.29912
    },
@@ -595,7 +595,7 @@
   "都會公園|悅讀": "l",
   "未來境|未來章|未來序": "r",
   "丹映": "r",
-  "Project No.14": "b",
+  "南屏和煦": "b",
   "Project No.15": "l"
  },
  "circle_label_phone": {
@@ -606,7 +606,7 @@
   "都會公園|悅讀": "b",
   "未來境|未來章|未來序": "b",
   "丹映": "r",
-  "Project No.14": "t",
+  "南屏和煦": "t",
   "Project No.15": "b"
  },
  "overview": [
@@ -715,11 +715,13 @@
    "works": "/works/#danying"
   },
   {
-   "name": "Project No.14",
+   "name": "南屏和煦",
    "area": "gushan",
-   "rooms": "房型規劃中",
-   "status": "soon",
-   "eta": "2026 年 12 月"
+   "rooms": "一房一廳",
+   "status": "rent",
+   "img": "nanping-01-living",
+   "pos": "50% 55%",
+   "detail": "/homes/nanping/"
   },
   {
    "name": "Project No.15",
