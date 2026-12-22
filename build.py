@@ -264,6 +264,13 @@ def build_meta(sitemap, common):
           '  X-Frame-Options: DENY\n  Content-Security-Policy: frame-ancestors \'none\'\n')
 
 
+def build_redirects(common):
+    """IG 個人檔案不接受 line.me 網址，改貼這兩個短網址轉到 LINE。"""
+    links = {'/line-owner': common['LINE_OWNER'], '/line-home': common['LINE_RESIDENT']}
+    write(os.path.join(OUT, '_redirects'),
+          ''.join(f'{p} {url} 302\n{p}/ {url} 302\n' for p, url in links.items()))
+
+
 def main():
     if '--images' in sys.argv or not os.path.exists(os.path.join(ROOT, 'tools', 'images.json')):
         images = build_images()
@@ -274,6 +281,7 @@ def main():
             os.remove(p)
     sitemap, common = build_pages(images)
     build_bundles(common)
+    build_redirects(common)
     if not any(a.startswith('--only=') for a in sys.argv):
         build_meta(sitemap, common)
     print(f'完成：{len(sitemap)} 頁 → public/')
