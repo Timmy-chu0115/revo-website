@@ -116,6 +116,8 @@ footnote: 地圖資料：內政部   # 選填：頁尾版權列旁的資料出�
 | 隱私權政策 | `/privacy/` | privacy.html |
 | 找不到頁面 | （404.html） | 404.html |
 
+短網址（IG 不能直接貼 line.me 網址時使用，由 `build.py` 產生 `public/_redirects`）：`/line-owner` → 屋主 LINE、`/line-home` → 官方 LINE。
+
 ## 表單防機器人（Cloudflare Turnstile）
 
 `site.config.json` 的 `turnstile_sitekey` 留空＝不啟用（只靠隱藏欄位 `website` 與後端「同一支手機 60 秒一筆」）。啟用步驟：
