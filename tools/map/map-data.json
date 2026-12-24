@@ -51,7 +51,7 @@
      "未來章",
      "未來序"
     ],
-    "status": "rent",
+    "status": "occ",
     "lat": 22.74279,
     "lng": 120.31357
    }
@@ -655,10 +655,10 @@
    "name": "未來境",
    "area": "qiaotou",
    "rooms": "兩房一衛",
-   "status": "rent",
+   "status": "occ",
    "img": "weilai-01-living",
    "pos": "50% 50%",
-   "detail": "/homes/weilai-jing/"
+   "works": "/homes/weilai-jing/"
   },
   {
    "name": "未來章",
