@@ -41,7 +41,7 @@ MOBILE_BP = 899  # px，<= 這個寬度用手機版
 
 HEADER_CTA = {
     'owner': '<a class="nav-cta" href="{LINE_OWNER}" target="_blank" rel="noopener">LINE 諮詢</a>',
-    'resident': '<a class="nav-cta" href="{LINE_RESIDENT}" target="_blank" rel="noopener"><img src="/assets/icons/icon-line-ink-square.png" alt="" width="18" height="18">預約參觀</a>',
+    'resident': '<a class="nav-cta" href="{LINE_RESIDENT}" target="_blank" rel="noopener"><img src="/assets/icons/icon-line-ink-square.png" alt="" width="18" height="18">官方 LINE</a>',
 }
 BOTTOMBAR = {
     'owner': '<div class="bottombar" data-bottombar aria-label="快速聯繫">'
@@ -50,7 +50,7 @@ BOTTOMBAR = {
              '<img src="/assets/icons/icon-line-ink-round.png" alt="" width="20" height="20">LINE 聊聊</a></div>',
     'resident': '<div class="bottombar" data-bottombar aria-label="快速聯繫">'
                 '<a class="btn btn-primary grow" href="{LINE_RESIDENT}" target="_blank" rel="noopener">'
-                '<img src="/assets/icons/icon-line-white-square.png" alt="" width="20" height="20">預約參觀</a></div>',
+                '<img src="/assets/icons/icon-line-white-square.png" alt="" width="20" height="20">官方 LINE</a></div>',
     'none': '',
 }
 
