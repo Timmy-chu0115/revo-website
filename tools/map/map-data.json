@@ -71,7 +71,7 @@
     "names": [
      "南屏和煦"
     ],
-    "status": "rent",
+    "status": "occ",
     "lat": 22.66452,
     "lng": 120.29912
    },
@@ -718,10 +718,10 @@
    "name": "南屏和煦",
    "area": "gushan",
    "rooms": "一房一廳",
-   "status": "rent",
+   "status": "occ",
    "img": "nanping-01-living",
    "pos": "50% 55%",
-   "detail": "/homes/nanping/"
+   "works": "/homes/nanping/"
   },
   {
    "name": "Project No.15",
